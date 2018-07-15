@@ -7,6 +7,7 @@ Second line - complex numbers separated by commas int inti + inti, int + inti, i
 For example the next input:
 
 4
+
 3+0i,2+0i,0+1i
 
 Represents the polynomial 3x ^ 2 + 2x + i and the goal is to calculate the roots of the unit of order 4.
